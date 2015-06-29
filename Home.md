@@ -2,10 +2,10 @@
 
  so here we go! 
 
-1 Chap 1
-2 Chap 2
+7 Chap1
+8 Chap2
 
-And here is anoter 1:
+### And here is anoter 1:
 
 + my item
 + one more
